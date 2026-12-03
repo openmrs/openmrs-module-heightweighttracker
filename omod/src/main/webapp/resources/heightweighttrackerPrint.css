@@ -17,16 +17,16 @@ div#content	{ padding: 1px; 	}
 		
 .value-label	{ font-weight: bold; }
 .value-data 	{ 
-				  font-family: ÔLucida ConsoleÕ, Monaco, monospace;
+				  font-family: â€˜Lucida Consoleâ€™, Monaco, monospace;
 				  font-size: 11px;
 				  color: #003366;
 				}
 .value-calculated 	{ 
-				  font-family: ÔLucida ConsoleÕ, Monaco, monospace;
+				  font-family: â€˜Lucida Consoleâ€™, Monaco, monospace;
 				  font-size: 11px;
 				  color: #5B1094;
 				}
-.value-date 	{ font-family: ÔLucida ConsoleÕ, Monaco, monospace;
+.value-date 	{ font-family: â€˜Lucida Consoleâ€™, Monaco, monospace;
 				  font-size: 11px;
 				  color: #003366;
 				 }
